@@ -57,3 +57,6 @@ Sin embargo, el punto donde se entrelazan los conceptos es (por lo general) el s
 3. Fuerzo sincronía cuando invoco esa función que devuelve la Promise (`const result = await fetch(...)`).
 
 Eso me permite laburar con el código de forma más limpia y entendible que si se usan sólo callbacks o sólo promises (no es que esos métodos no sirvan ni sean válidos).
+
+`Async await está totalmente acoplado a promises, ya que await solo se le puede hacer a una promise`
+`Toda su implementación es sintactic sugar de promises`
